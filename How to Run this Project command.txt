@@ -1,0 +1,10 @@
+How to Run this Project
+----------------------
+# Create virtual environment
+python -m venv venv
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run chatbot
+streamlit run app.py
